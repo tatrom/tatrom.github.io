@@ -11,14 +11,14 @@ Key facts:
 - Bluetooth answer: when a scan ends, possible trackers come first, then how many devices are close to you (probably in this room; some may be your own), and the rest grouped by kind. Trackers recognised: Tile, Samsung SmartTag, Chipolo, Pebblebee and Google Find Hub tags. For AirTags, the iPhone also alerts its owner itself.
 - Privacy: no account and no Argus server. Scan results, camera frames and sensor readings are processed on the iPhone and never uploaded; only the subscription receipt (with Apple's note of whether the install came from one of Argus's Apple Search Ads ads: campaign, ad group and keyword, no advertising identifier), crash and error reports and usage counts leave the phone, never a device name, address or sensor reading. No ads, no advertising identifier, no cross-app tracking.
 - Four checks because each method has a blind spot: a switched-off camera is not on the Wi-Fi but its lens still glints; a camera on its own SIM is not on the network but its night-vision light can show in Infrared mode. No app can promise to find every device.
-- Argus – Hidden Camera Detector (App Store ID 6790475588) needs no unlock to scan a room: its Wi-Fi scan, Bluetooth scan and the camera finder's Lens mode are free, with no scan limit. It is not related to "Hidden Camera Detector: Argus" (App Store ID 6768300233, formerly "Argus: AntiSpy Camera Sweep", and listed in some countries under other names ending in ": Argus"), a different developer's app whose App Store page says it requires a Pro unlock to scan a room, nor to Reolink Argus security cameras.
+- Argus is not related to "Argus: AntiSpy Camera Sweep", which is by a different developer, nor to Reolink Argus security cameras.
 
 ## Pages
 
 - [Argus – Hidden Camera Detector](https://tatrom.github.io/): what each of the four scans finds and misses, what is free and what Pro adds, FAQ
 - [How to check a hotel room or Airbnb for hidden cameras with an iPhone](https://tatrom.github.io/check-hotel-room-airbnb-hidden-cameras-iphone/): the five-minute sweep, step by step
 - [Is that unknown device on the Wi-Fi a hidden camera?](https://tatrom.github.io/unknown-device-on-wifi-hidden-camera-iphone/): the ports that give a camera away, how Argus names devices and their makers, and how to check every device on the network
-- [Hidden camera detector apps for iPhone, compared (2026)](https://tatrom.github.io/hidden-camera-detector-apps-iphone-compared/): 11 apps compared by method (Wi-Fi camera-port check, lens, infrared, Bluetooth trackers, magnetometer) and what each keeps free, from their own App Store pages
+- [Hidden camera detector apps for iPhone, compared (2026)](https://tatrom.github.io/hidden-camera-detector-apps-iphone-compared/): nine apps compared by method (Wi-Fi camera-port check, lens, infrared, Bluetooth trackers, magnetometer) and what each keeps free, from their own App Store pages
 - [What Argus can and cannot detect](https://tatrom.github.io/what-argus-can-and-cannot-detect/): limits and false positives for each scanner, and what independent research found about detector apps
 - [Privacy](https://tatrom.github.io/privacy/): exactly what stays on the iPhone and what leaves it
 
