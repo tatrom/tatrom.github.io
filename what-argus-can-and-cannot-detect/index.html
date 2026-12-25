@@ -27,7 +27,7 @@
       "description": "The honest limits of Argus – Hidden Camera Detector for iPhone, scanner by scanner: what each scan finds, what it misses, and its common false positives.",
       "author": { "@type": "Person", "name": "Roman Hadiiev" },
       "datePublished": "2026-09-20",
-      "dateModified": "2026-11-12",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": "https://tatrom.github.io/what-argus-can-and-cannot-detect/",
       "about": { "@type": "MobileApplication", "name": "Argus – Hidden Camera Detector" }
     }
@@ -104,7 +104,7 @@
 <div class="wrap hero">
     <div class="prose">
         <h1>What Argus can and cannot detect</h1>
-        <p class="meta">Updated 12 November 2026</p>
+        <p class="meta">Updated 25 December 2026</p>
         <p class="lead">Argus combines four detection methods in one app because each one has a blind spot.
             This page says exactly where those blind spots are. If an app tells you a room is clean, it is
             telling you something it cannot know.</p>
@@ -117,13 +117,14 @@
             <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M1.5 9a15 15 0 0 1 21 0"/></svg>
             <h2>Wi-Fi scanner</h2>
             <p class="finds"><strong>Finds:</strong> devices on the network you joined that answer a scan or
-                announce themselves, the names, models and kinds they announce and, on iOS 27, a device's maker
-                from its hardware address, how fast each answered, and which of the known camera and DVR ports are
-                open. An open port commonly
+                announce themselves, and cameras that ignore a scan but keep a camera port open. For each, Argus
+                reads the name, model and kind it announces and, on iOS 27, its maker from its hardware address,
+                how fast it answered, and which of the known camera and DVR ports are open. An open port commonly
                 used by RTSP can indicate a streaming service; it does not confirm that the device is a camera.
                 When a port answers, Argus asks it what it is and shows the reply, which often names the
                 firmware and identifies the software far better than the port number alone.</p>
-            <p class="finds"><strong>Misses:</strong> a device that neither answers a ping nor announces itself, cameras on a separate or
+            <p class="finds"><strong>Misses:</strong> a device that stays silent on every check (no reply to a ping, no
+                announcement, no open camera port), cameras on a separate or
                 isolated network — common on hotel guest Wi-Fi, which hides guests from each other — cameras with
                 their own cellular connection, cameras that record to a memory card, and anything wired to a
                 network you cannot join. Whether an address is new shows from your second scan of the same network range onwards, so on a first visit that column stays silent.</p>
